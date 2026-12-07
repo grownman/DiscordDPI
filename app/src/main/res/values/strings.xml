@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Discord DPI</string>
+    <string name="subtitle">Local rootless DPI bypass + encrypted DNS, Discord only</string>
+
+    <string name="status_disconnected">Stopped</string>
+    <string name="status_connected">Active: only Discord is routed</string>
+    <string name="btn_connect">Start</string>
+    <string name="btn_disconnect">Stop</string>
+    <string name="btn_open_discord">Open Discord</string>
+    <string name="btn_test">Test this network</string>
+
+    <string name="label_method">Method</string>
+    <string name="label_auto">auto</string>
+    <string name="mode_auto">Automatic (recommended)</string>
+    <string name="st_none">DoH only (no splitting)</string>
+    <string name="st_head">TCP split (start of packet)</string>
+    <string name="st_sni">TCP split (inside SNI)</string>
+    <string name="st_tlsrec">TLS record split (SNI)</string>
+
+    <string name="net_none">No network</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_cell">Mobile data</string>
+    <string name="net_other">Other network</string>
+
+    <string name="detail_testing">testing methods on this network…</string>
+    <string name="detail_none_worked">no method passed the test on this network</string>
+
+    <string name="test_running">Testing… (up to ~10 s)</string>
+    <string name="test_failed">The test could not run.</string>
+    <string name="rep_none">(none)</string>
+    <string name="rep_net">Network: %1$s</string>
+    <string name="rep_sysdns">System DNS: %1$s</string>
+    <string name="rep_doh">DoH DNS: %1$s</string>
+    <string name="rep_no_target">Could not resolve discord.com at all (DNS blocked or no internet).</string>
+    <string name="rep_tcp_ok">TCP :443 OK (%1$d ms)</string>
+    <string name="rep_tcp_fail">TCP :443 failed (%1$s)</string>
+    <string name="rep_tls_head">TLS handshake test (SNI = discord.com):</string>
+    <string name="rep_verdict_ip">Cannot even open a TCP connection to Discord. This looks like an IP-level block or no internet; splitting cannot fix that.</string>
+    <string name="rep_verdict_dns_only">No SNI blocking seen on this network. If Discord still fails, the problem is DNS, and DoH only is enough.</string>
+    <string name="rep_verdict_best">Working method: %1$s. Automatic mode will use it.</string>
+    <string name="rep_verdict_nothing">No method got a handshake through. Probably an IP-level or deeper block that splitting cannot beat on this network.</string>
+
+    <string name="info_footer">Everything runs on this phone. No remote server, your IP does not change, and only Discord traffic is touched. Android shows a key icon because it uses its local VPN interface. Voice (UDP) is forwarded as is; splitting only helps TCP.</string>
+
+    <string name="notif_channel_name">Discord DPI</string>
+    <string name="notif_title">Discord DPI is active</string>
+    <string name="notif_text">Only Discord traffic is routed locally</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="error_discord_not_installed">Discord is not installed</string>
+    <string name="error_vpn_denied">Could not start: VPN permission was denied or revoked</string>
+</resources>

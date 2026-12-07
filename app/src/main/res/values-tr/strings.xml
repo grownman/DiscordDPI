@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Discord DPI</string>
+    <string name="subtitle">Rootsuz, cihaz içi DPI aşma + şifreli DNS, sadece Discord</string>
+
+    <string name="status_disconnected">Durduruldu</string>
+    <string name="status_connected">Aktif: sadece Discord yönlendiriliyor</string>
+    <string name="btn_connect">Başlat</string>
+    <string name="btn_disconnect">Durdur</string>
+    <string name="btn_open_discord">Discord\u2019u aç</string>
+    <string name="btn_test">Bu ağı test et</string>
+
+    <string name="label_method">Yöntem</string>
+    <string name="label_auto">otomatik</string>
+    <string name="mode_auto">Otomatik (önerilen)</string>
+    <string name="st_none">Sadece DoH (bölme yok)</string>
+    <string name="st_head">TCP bölme (paket başı)</string>
+    <string name="st_sni">TCP bölme (SNI içinden)</string>
+    <string name="st_tlsrec">TLS kaydı bölme (SNI)</string>
+
+    <string name="net_none">Ağ yok</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_cell">Mobil veri</string>
+    <string name="net_other">Diğer ağ</string>
+
+    <string name="detail_testing">bu ağda yöntemler test ediliyor…</string>
+    <string name="detail_none_worked">bu ağda hiçbir yöntem testi geçemedi</string>
+
+    <string name="test_running">Test ediliyor… (en fazla ~10 sn)</string>
+    <string name="test_failed">Test çalıştırılamadı.</string>
+    <string name="rep_none">(yok)</string>
+    <string name="rep_net">Ağ: %1$s</string>
+    <string name="rep_sysdns">Sistem DNS: %1$s</string>
+    <string name="rep_doh">DoH DNS: %1$s</string>
+    <string name="rep_no_target">discord.com hiç çözülemedi (DNS engelli ya da internet yok).</string>
+    <string name="rep_tcp_ok">TCP :443 tamam (%1$d ms)</string>
+    <string name="rep_tcp_fail">TCP :443 başarısız (%1$s)</string>
+    <string name="rep_tls_head">TLS el sıkışma testi (SNI = discord.com):</string>
+    <string name="rep_verdict_ip">Discord\u2019a TCP bağlantısı bile açılamıyor. Bu IP düzeyinde bir engele ya da internet kesintisine benziyor; bölme bunu çözemez.</string>
+    <string name="rep_verdict_dns_only">Bu ağda SNI engeli görünmüyor. Discord yine de açılmıyorsa sorun DNS\u2019tir; sadece DoH yeterli.</string>
+    <string name="rep_verdict_best">Çalışan yöntem: %1$s. Otomatik mod bunu kullanacak.</string>
+    <string name="rep_verdict_nothing">Hiçbir yöntem el sıkışmayı geçiremedi. Muhtemelen IP düzeyinde ya da bölmeyle aşılamayan daha derin bir engel var.</string>
+
+    <string name="info_footer">Her şey bu telefonda çalışır. Uzak sunucu yok, IP adresin değişmez ve yalnızca Discord trafiğine dokunulur. Android, yerel VPN arayüzünü kullandığı için anahtar simgesi gösterir. Ses (UDP) olduğu gibi iletilir; bölme yalnızca TCP için işe yarar.</string>
+
+    <string name="notif_channel_name">Discord DPI</string>
+    <string name="notif_title">Discord DPI aktif</string>
+    <string name="notif_text">Yalnızca Discord trafiği yerel olarak yönlendiriliyor</string>
+    <string name="notif_action_stop">Durdur</string>
+
+    <string name="error_discord_not_installed">Discord yüklü değil</string>
+    <string name="error_vpn_denied">Başlatılamadı: VPN izni reddedildi ya da geri alındı</string>
+</resources>
