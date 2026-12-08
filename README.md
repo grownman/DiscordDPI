@@ -40,9 +40,3 @@ Gereksinim: Android 11+ (minSdk 30). Hızlı Ayarlar'dan "Discord DPI" döşemes
 - TLS ClientHello üretimi, SNI konumu ve bölme planları, aynı mantığın Python karşılığıyla **gerçek bir OpenSSL TLS 1.3 sunucusuna** karşı denendi; dört yöntem de ServerHello aldı. DNS ayrıştırma ve IP/TCP sağlama toplamı hesabı da doğrulandı.
 - **Android derlemesi ve gerçek operatör testi yapılmadı** (SDK/ağ yok). İlk derlemede küçük bir hata çıkabilir.
 - Bölmeyi aşan engeller (IP engeli, ses/UDP engeli, bölmeyi birleştiren operatör ara kutuları) bu yöntemle çözülemez; test raporu bunu açıkça söyler.
-
-## GitHub'da otomatik derleme
-
-Depoya `.github/workflows/build.yml` dahildir. `main` dalına her gönderimde (push) GitHub sunucusunda debug APK derlenir:
-**Actions** sekmesi → son çalışma → sayfanın altındaki **Artifacts** → `DiscordDPI-debug-apk` (zip içinde `app-debug.apk`).
-Derleme hata verirse aynı sayfadaki kırmızı adımın log çıktısı sorunu gösterir.
